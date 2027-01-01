@@ -120,5 +120,28 @@ if(location.protocol==='file:'){
 });
 
 </script>
+<script>
+document.querySelectorAll('a[href]').forEach(function(link) {
+  const routes = {
+    '#home': '/',
+    '#about': '/about/',
+    '#services': '/services/',
+    '#seo': '/services/seo/',
+    '#link-building': '/services/link-building/',
+    '#digital-marketing': '/services/digital-marketing/',
+    '#meta-ads': '/services/meta-ads/',
+    '#portfolio': '/portfolio/',
+    '#blog': '/insights/',
+    '#contact': '/contact/',
+    'founder.html': '/founder/'
+  };
+
+  const href = link.getAttribute('href');
+
+  if (routes[href]) {
+    link.setAttribute('href', routes[href]);
+  }
+});
+</script>
 </body>
 </html>
