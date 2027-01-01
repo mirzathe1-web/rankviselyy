@@ -119,14 +119,6 @@ if(location.protocol==='file:'){
 }
 });
 
-</script><script>
-function cleanSectionURL() {
-  if (window.location.hash) {
-    history.replaceState(null, "", window.location.pathname + window.location.search);
-  }
-}
-window.addEventListener("hashchange", cleanSectionURL);
-window.addEventListener("load", cleanSectionURL);
 </script>
 </body>
 </html>
