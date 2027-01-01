@@ -118,7 +118,11 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;line-height:1.68;fon
 
 
 .social-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 10px;border-radius:4px;font-weight:500;font-size:11px;min-width:0;height:32px}.social-glyph{font:700 14px Arial;line-height:1}.ig-mark{width:12px;height:12px;display:inline-block;border:1px solid currentColor;border-radius:3px;position:relative}.ig-mark:before{content:"";position:absolute;width:5px;height:5px;left:50%;top:50%;transform:translate(-50%,-50%);border:1px solid currentColor;border-radius:50%}.ig-mark:after{content:"";position:absolute;right:1px;top:1px;width:1.5px;height:1.5px;background:currentColor;border-radius:50%}.footer-contact-extra{overflow-wrap:anywhere}.social-link:not([href]){color:#aaa}
-</style>
+</style>section[data-view="home"] > section:has(.team-grid),
+section[data-view="team"],
+a[href="#team"] {
+    display: none !important;
+}
 </head>
 <body>
 <header class="site-header"><div class="container nav">
