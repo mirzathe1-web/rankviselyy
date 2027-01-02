@@ -13,3 +13,20 @@
 .footer-brand-wall {
     display: none !important;
 }
+
+/* Rank Visely: frosted glass service navigation */
+.rv-service-menu{position:relative;flex-shrink:0}
+.rv-service-toggle{display:flex;align-items:center;gap:6px;padding:8px 0;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;white-space:nowrap}
+.rv-service-toggle svg{width:13px;height:13px;transition:transform .2s}
+.rv-service-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+.rv-service-toggle:focus-visible,.rv-service-panel a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.rv-service-panel[hidden]{display:none!important}
+.site-header.rv-dropdown-open{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.nav-links .rv-service-panel{position:absolute;top:100%;left:50%;transform:translateX(-50%);width:278px;box-sizing:border-box;padding:10px 16px;background:rgba(255,255,255,.72);backdrop-filter:blur(22px) saturate(125%);-webkit-backdrop-filter:blur(22px) saturate(125%);border:1px solid rgba(255,255,255,.65);border-radius:15px;box-shadow:0 16px 45px #0003;color:#111;z-index:100;animation:rv-dropdown-in .18s ease-out}
+.nav-links .rv-service-panel a{display:block;white-space:normal;padding:13px 8px;line-height:1.4;border-bottom:1px solid #1112;color:#111;text-align:left;border-radius:4px}
+.nav-links .rv-service-panel a:last-child{border-bottom:0}
+.nav-links .rv-service-panel a:after{display:none}
+.nav-links .rv-service-panel a:hover{background:#ffffff55}
+@keyframes rv-dropdown-in{from{opacity:0}to{opacity:1}}
+@media(max-width:760px){.nav-links .rv-service-menu{width:100%}.nav-links .rv-service-toggle{width:100%;justify-content:space-between}.site-header.rv-dropdown-open .nav-links.open{background:rgba(255,255,255,.78);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);max-height:calc(100dvh - 72px);overflow:auto}.nav-links .rv-service-panel{position:static;transform:none;width:100%;margin-top:5px;background:rgba(255,255,255,.25);box-shadow:none;border:1px solid #1112;backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media(prefers-reduced-motion:reduce){.rv-service-panel,.rv-service-toggle svg{animation:none!important;transition:none!important}}
