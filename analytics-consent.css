@@ -1,0 +1,11 @@
+.rv-cookie-banner[hidden]{display:none!important}
+.rv-cookie-banner{position:fixed;z-index:1000;bottom:22px;left:22px;right:auto;width:min(480px,calc(100% - 44px));max-height:calc(100dvh - 44px);overflow:auto;background:#fff;color:#101010;border:1px solid #d1d1cd;border-radius:3px;box-shadow:0 14px 60px #0003;padding:23px 24px;font:14px/1.55 Arial,Helvetica,sans-serif;box-sizing:border-box}
+.rv-cookie-banner h2{font:400 25px/1.15 Georgia,'Times New Roman',serif;letter-spacing:-.025em;margin:0 0 10px;color:#101010}
+.rv-cookie-banner p{margin:0;color:#404040;font:14px/1.55 Arial,Helvetica,sans-serif}
+.rv-cookie-banner a{text-decoration:underline;text-underline-offset:3px}
+.rv-cookie-actions{display:flex;gap:9px;margin-top:18px;flex-wrap:wrap}
+.rv-cookie-actions button{flex:1 1 170px;border:1px solid #161616;border-radius:24px;background:#161616;color:white;min-height:44px;padding:10px 14px;font:600 13px/1.35 Arial,Helvetica,sans-serif;cursor:pointer}
+.rv-cookie-actions button:hover{background:#3a3a3a}
+.rv-cookie-actions button:focus-visible,.rv-cookie-preferences:focus-visible{outline:2px solid #888;outline-offset:4px}
+.rv-cookie-preferences{font:inherit;color:inherit;line-height:inherit;border:0;background:transparent;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:560px){.rv-cookie-banner{left:12px;bottom:12px;width:calc(100% - 24px);max-height:calc(100dvh - 24px);padding:19px}.rv-cookie-actions{gap:8px}.rv-cookie-actions button{flex-basis:135px}}
