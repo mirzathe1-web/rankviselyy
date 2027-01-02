@@ -1,0 +1,7 @@
+title: Rank Visely
+url: "https://rankvisely.co.uk"
+baseurl: ""
+timezone: Europe/London
+markdown: kramdown
+permalink: /:title/
+future: false

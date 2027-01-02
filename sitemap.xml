@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://rankvisely.co.uk/</loc></url>
@@ -8,7 +11,10 @@
   <url><loc>https://rankvisely.co.uk/services/digital-marketing/</loc></url>
   <url><loc>https://rankvisely.co.uk/services/meta-ads/</loc></url>
   <url><loc>https://rankvisely.co.uk/portfolio/</loc></url>
-  <url><loc>https://rankvisely.co.uk/insights/</loc></url>
+  <url><loc>https://rankvisely.co.uk/blog/</loc></url>
   <url><loc>https://rankvisely.co.uk/contact/</loc></url>
   <url><loc>https://rankvisely.co.uk/founder/</loc></url>
+{% for post in site.posts %}
+  <url><loc>{{ post.url | absolute_url | xml_escape }}</loc><lastmod>{{ post.date | date_to_xmlschema }}</lastmod></url>
+{% endfor %}
 </urlset>
